@@ -1,0 +1,23 @@
+1. Dataset Location
+The raw linguistic data is stored in the file collocation_dataset.xlsx located in the project root directory.
+
+2. Data Source
+150 English collocations were extracted from the Oxford Collocations Dictionary. These were then processed through Google Translate and DeepL NMT engines for comparative analysis.
+
+3. How to Access the Data
+
+Option 1 (Manual): You can open collocation_dataset.xlsx directly using Microsoft Excel or Google Sheets to view the original phrases, machine-translated outputs, and human evaluation labels.
+
+Option 2 (Programmatic): The data is automatically accessed and processed by the main.py script. The script uses the pandas library to read the dataset and generate statistical visualizations.
+
+4. Data Organization
+The dataset is structured with clear headers:
+
+English Phrase: The source text.
+
+Google Translate / DeepL: The NMT results.
+
+Human evaluation: Rating categories (Correct, Unnatural, Wrong).
+
+5. Additional Reference
+For quick viewing without software, the entire dataset has also been compiled into the Appendices of the final PDF report.
